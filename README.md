@@ -1,9 +1,19 @@
-# Logic Gates — Educational Website
+# Logic Gates — Arabic Educational Website
 
-Arabic educational material introducing digital logic gates, truth tables and practical examples, including AND and OR. The source describes a team project; team attribution and existing media rights should be preserved.
+**Digital logic · collaborative teaching resource**
 
-## View locally
+Arabic material introducing digital logic gates, truth tables and examples for a team project.
 
-Open `index.html` with a modern browser. Preserve the adjacent source and asset paths. Check the existing media and third-party licenses before further reuse or deployment.
+## Presentation coverage
 
-[View the existing GitHub Pages site](https://boodybo.github.io/Logical/).
+- AND, OR and NOT logic gates.
+- NAND, NOR, XOR and XNOR truth-table concepts.
+- An adjacent simulator directory for reference; it is a separate bundled component.
+
+## View the existing presentation
+
+[Open the published site](https://boodybo.github.io/Logical/) or open [`index.html`](index.html) locally in a modern browser. Keep the adjacent asset structure intact.
+
+## Project scope and attribution
+
+The source identifies a team project; preserve team attribution and verify the bundled simulator's license and existing media rights before reuse. Do not represent the simulator itself as original work.
